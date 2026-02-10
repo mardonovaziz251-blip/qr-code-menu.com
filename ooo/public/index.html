@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Culinary Delight - Digital Menu for Fine Dining. Register to access our curated selection of appetizers, main courses, drinks, and desserts.">
+    <meta name="theme-color" content="#000000">
+    <title>Culinary Delight - Restaurant Digital Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // Redirect to Next.js app
+        window.location.href = '/';
+    </script>
+</head>
+<body>
+    <div style="display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+        <div style="text-align: center;">
+            <h1 style="font-size: 2rem; font-weight: 300; letter-spacing: -0.5px; margin-bottom: 1rem;">Culinary Delight</h1>
+            <p style="font-size: 1rem; color: #757575; margin-bottom: 2rem;">Loading...</p>
+        </div>
+    </div>
+</body>
+</html>
+            </button>
+            <button class="category-btn" data-category="drinks" aria-pressed="false">
+                Drinks
+            </button>
+            <button class="category-btn" data-category="desserts" aria-pressed="false">
+                Desserts
+            </button>
+        </nav>
+
+        <!-- Skeleton Loaders -->
+        <div class="menu-grid" id="skeletonContainer">
+            <div class="menu-card skeleton"></div>
+            <div class="menu-card skeleton"></div>
+            <div class="menu-card skeleton"></div>
+            <div class="menu-card skeleton"></div>
+            <div class="menu-card skeleton"></div>
+            <div class="menu-card skeleton"></div>
+        </div>
+
+        <!-- Menu Items Grid -->
+        <div class="menu-grid" id="menuGrid"></div>
+
+        <!-- No Results Message -->
+        <div class="no-results hidden" id="noResults">
+            <p>No items found matching your search.</p>
+            <button class="reset-btn" onclick="document.getElementById('searchInput').value = ''; filterMenu();">Clear Search</button>
+        </div>
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top hidden" id="scrollToTop" aria-label="Scroll to top" title="Scroll to top">
+        ↑
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 Culinary Delight. All rights reserved. | Scan QR code to access this menu</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
